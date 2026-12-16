@@ -1,12 +1,12 @@
 ---
 id: 01-usage-report
-status: draft
+status: accepted
 owner: Daniel
 template: v1
 ---
 # Intent: Claude usage report
 
-History: Drafted by Claude on 2026-12-10, after the skill was built, from its README, its SKILL.md and Daniel's answers on publishing. No interview. Not accepted.
+History: Drafted by Claude on 2026-12-10, after the skill was built, from its README, its SKILL.md and Daniel's answers on publishing. No interview. ACCEPTED 2026-12-15 by Daniel, with C2 corrected.
 
 ## Problem
 A person using Claude Code can run out of plan limits without knowing what used them: which sessions, models, connectors or tools. (Written after the skill was built, from the README.)
@@ -24,7 +24,7 @@ This is published as portfolio work: it is not really meant to be used, but it s
 
 ## Constraints
 - C1: Free. It can run without a model, so it uses no tokens.
-- C2: Nothing leaves the computer. Configuration values are never printed, only names.
+- C2: The script sends nothing anywhere. When Claude runs it, the output goes to Anthropic with the chat. Configuration values are never printed, only names.
 - C3: It changes no settings and deletes nothing.
 
 ## Not in scope
